@@ -1,0 +1,23 @@
+numpy stands for numerical python lib used for working with arrays. 
+arrays: [] list['heteroginity']
+matrices: numpy lib is used for that 
+defference bewteen arrays and list
+1. arrays are fast as compared to list
+step1: install library like:
+   pip install numpy
+step2: import numpuy as numpuy
+x=np.array(5)
+print(type(x))
+
+
+
+difference bewteen list and numpy array in python
+list                            numpy array
+1. slow                         fast
+2. non-contiguous               contiguous
+3. heterogenous                 homogeneous
+4. execution is defferent here  and here
+if we see like the lists are executed by the pytyon compiler and if we talk about the numpy array there is different scenerio 
+like the numpy array bypasses the python intrepeter to go to the kernal CPU for exection because having the C optimized to directly connect 
+with the hardware.
+

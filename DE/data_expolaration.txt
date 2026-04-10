@@ -1,0 +1,33 @@
+DE: 
+    what is data?
+    it is gethered and raw form and it can be represented in graphs, tables, and charts.
+    it is a collection of facts, such as numbers, words, measurements, observations or even just descriptions of things.
+    
+what is data exploration?
+analyze, visualize, and summarize data to discover its underlying structure, patterns, and relationships.
+
+steps1:data, excel, csv
+step2: connect to data source
+setp3: visualize the data
+
+advantage: 
+. quick overview
+. reduce complixity
+. shared sources
+. decision making
+. time reducing
+
+tools: for visualization
+1. powerbi
+2. cad
+3. fusion charts
+4. tableau
+5. rapid minor
+most used tools are 1. and 4.
+
+Data Analysis?
+it is a process of cleaning, transform, useful insights provided in python in order to to this 
+tools for DA:
+1. numpy: numpy: arrays list[] arrays
+    matrix: rows and columns
+2. pandas: most important for data science: 
